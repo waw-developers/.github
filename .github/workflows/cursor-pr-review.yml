@@ -1,4 +1,4 @@
-# Reusable pull request review for waw-developers and PRComputer repositories.
+# Reusable pull request review for waw-developers repositories.
 # Call with: uses: waw-developers/.github/.github/workflows/cursor-pr-review.yml@main
 #
 # Rollout profiles:

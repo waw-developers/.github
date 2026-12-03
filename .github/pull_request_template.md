@@ -19,7 +19,7 @@ What changed and why?
 
 ## Affected components
 
-- [ ] Odoo Backend
+- [ ] Backend
 - [ ] API
 - [ ] Frontend
 - [ ] Database
